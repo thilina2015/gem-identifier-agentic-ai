@@ -1,0 +1,26 @@
+GEMOLOGICAL OPTICAL & HARDNESS DIAGNOSTIC REFERENCE MANUAL
+
+Table 1: Mohs Hardness & Refractive Index (RI) Master Matrix
+
+Gemstone Species       | Mohs Hardness | Refractive Index (RI) | Birefringence | Specific Gravity (SG) | Crystal System
+-----------------------|---------------|-----------------------|---------------|-----------------------|---------------
+Diamond                | 10.0          | 2.417                 | Isotropic (0) | 3.52                  | Isometric
+Corundum (Sapphire)    | 9.0           | 1.762 - 1.770         | 0.008         | 4.00                  | Trigonal
+Corundum (Ruby)        | 9.0           | 1.762 - 1.770         | 0.008         | 4.00                  | Trigonal
+Chrysoberyl            | 8.5           | 1.746 - 1.755         | 0.009         | 3.73                  | Orthorhombic
+Spinel                 | 8.0           | 1.718                 | Isotropic (0) | 3.60                  | Isometric
+Topaz                  | 8.0           | 1.619 - 1.627         | 0.010         | 3.53                  | Orthorhombic
+Beryl (Emerald)        | 7.5 - 8.0     | 1.577 - 1.583         | 0.006         | 2.72                  | Hexagonal
+Beryl (Aquamarine)     | 7.5 - 8.0     | 1.577 - 1.583         | 0.006         | 2.72                  | Hexagonal
+Tourmaline             | 7.0 - 7.5     | 1.624 - 1.644         | 0.018 - 0.020 | 3.06                  | Trigonal
+Garnet (Tsavorite)     | 7.0 - 7.5     | 1.740                 | Isotropic (0) | 3.60                  | Isometric
+Zircon                 | 7.5           | 1.925 - 1.984         | 0.059         | 4.70                  | Tetragonal
+Tanzanite (Zoisite)    | 6.5 - 7.0     | 1.691 - 1.700         | 0.009         | 3.35                  | Orthorhombic
+Quartz (Amethyst)      | 7.0           | 1.544 - 1.553         | 0.009         | 2.65                  | Trigonal
+Peridot                | 6.5 - 7.0     | 1.654 - 1.690         | 0.036         | 3.34                  | Orthorhombic
+
+REFLECTIONS & LOOK-ALIKE RULE-OUT PROCEDURE:
+Step 1: Inspect Mohs Hardness value provided by user.
+Step 2: If Mohs = 9.0 and color is Blue, Sapphire is indicated. Tanzanite (Mohs 6.5) and Blue Topaz (Mohs 8.0) are completely eliminated due to hardness discrepancy.
+Step 3: If Mohs = 9.0 and color is Red, Ruby is indicated. Red Spinel (Mohs 8.0) and Garnet (Mohs 7.0) are ruled out.
+Step 4: If Mohs = 7.5-8.0 and color is Green, Emerald/Beryl is indicated. Peridot (Mohs 6.5) and Green Tourmaline (Mohs 7.0) are ruled out.

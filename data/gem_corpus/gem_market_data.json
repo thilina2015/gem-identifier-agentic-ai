@@ -1,0 +1,142 @@
+[
+  {
+    "gemstone": "Blue Sapphire (Corundum)",
+    "mohs_hardness": 9.0,
+    "color_grades": ["Royal Blue", "Cornflower Blue", "Vivid Blue", "Deep Blue"],
+    "price_per_carat_usd": {
+      "commercial": 400,
+      "fine": 1800,
+      "top_gem_quality": 4500,
+      "unheated_premium": 8500
+    },
+    "lkr_conversion_rate": 300,
+    "primary_origin": "Ratnapura & Elahera, Sri Lanka",
+    "look_alikes": [
+      {
+        "name": "Tanzanite",
+        "mohs": 6.5,
+        "distinction": "Tanzanite has Mohs hardness 6.5-7.0 (softer), strong trichroism (blue/violet/burgundy), and lower refractive index (1.69-1.70 vs Sapphire 1.76-1.77)."
+      },
+      {
+        "name": "Blue Topaz",
+        "mohs": 8.0,
+        "distinction": "Blue Topaz has Mohs hardness 8.0 (softer than Sapphire 9.0), lower specific gravity (3.53 vs 4.00), and distinct basal cleavage."
+      },
+      {
+        "name": "Cobalt Spinel",
+        "mohs": 8.0,
+        "distinction": "Spinel is singly refractive (isotropic), whereas Sapphire is doubly refractive (anisotropic, uniaxial negative)."
+      }
+    ]
+  },
+  {
+    "gemstone": "Ruby (Corundum)",
+    "mohs_hardness": 9.0,
+    "color_grades": ["Pigeon Blood Red", "Vivid Red", "Deep Purplish Red"],
+    "price_per_carat_usd": {
+      "commercial": 600,
+      "fine": 2500,
+      "top_gem_quality": 6500,
+      "unheated_premium": 12000
+    },
+    "lkr_conversion_rate": 300,
+    "primary_origin": "Ratnapura, Sri Lanka / Mogok, Myanmar",
+    "look_alikes": [
+      {
+        "name": "Red Spinel",
+        "mohs": 8.0,
+        "distinction": "Spinel has lower hardness (8.0), single refraction, octahedral crystal structure."
+      },
+      {
+        "name": "Almandine Garnet",
+        "mohs": 7.0,
+        "distinction": "Garnet is much softer (Mohs 7.0-7.5), singly refractive, denser reddish-brown overtones."
+      },
+      {
+        "name": "Rubellite Tourmaline",
+        "mohs": 7.0,
+        "distinction": "Tourmaline has lower hardness (7.0-7.5), strong dichroism, lower specific gravity (3.06)."
+      }
+    ]
+  },
+  {
+    "gemstone": "Emerald (Beryl)",
+    "mohs_hardness": 7.5,
+    "color_grades": ["Vivid Emerald Green", "Deep Green", "Bluish Green"],
+    "price_per_carat_usd": {
+      "commercial": 500,
+      "fine": 2000,
+      "top_gem_quality": 5000,
+      "minor_oil_premium": 9000
+    },
+    "lkr_conversion_rate": 300,
+    "primary_origin": "Colombia, Zambia, Sri Lanka (rare green beryl)",
+    "look_alikes": [
+      {
+        "name": "Tsavorite Garnet",
+        "mohs": 7.25,
+        "distinction": "Tsavorite is singly refractive with higher brilliance/fire, higher specific gravity (3.60 vs 2.72)."
+      },
+      {
+        "name": "Peridot",
+        "mohs": 6.5,
+        "distinction": "Peridot is softer (Mohs 6.5), yellow-green olive color, high birefringence (doubling of back facets)."
+      },
+      {
+        "name": "Green Tourmaline (Verdelite)",
+        "mohs": 7.0,
+        "distinction": "Strong dichroism with dark olive end-directions, lower RI (1.62-1.64)."
+      }
+    ]
+  },
+  {
+    "gemstone": "Padparadscha Sapphire",
+    "mohs_hardness": 9.0,
+    "color_grades": ["Lotus Pink-Orange", "Sunset Orange-Pink"],
+    "price_per_carat_usd": {
+      "commercial": 1200,
+      "fine": 4500,
+      "top_gem_quality": 10000,
+      "unheated_premium": 20000
+    },
+    "lkr_conversion_rate": 300,
+    "primary_origin": "Sri Lanka (Ceylon)",
+    "look_alikes": [
+      {
+        "name": "Imperial Topaz",
+        "mohs": 8.0,
+        "distinction": "Topaz is softer (Mohs 8.0), orthorhombic cleavage, lower RI (1.61-1.63)."
+      },
+      {
+        "name": "Orange-Pink Spinel",
+        "mohs": 8.0,
+        "distinction": "Spinel is singly refractive and softer (Mohs 8.0)."
+      }
+    ]
+  },
+  {
+    "gemstone": "Chrysoberyl Alexandrite",
+    "mohs_hardness": 8.5,
+    "color_grades": ["Teal Green to Purplish Red Color-Change"],
+    "price_per_carat_usd": {
+      "commercial": 1500,
+      "fine": 6000,
+      "top_gem_quality": 15000,
+      "dramatic_change_premium": 25000
+    },
+    "lkr_conversion_rate": 300,
+    "primary_origin": "Sri Lanka / Ural Mountains",
+    "look_alikes": [
+      {
+        "name": "Color-Change Garnet",
+        "mohs": 7.0,
+        "distinction": "Garnet is much softer (Mohs 7.0 vs 8.5), singly refractive."
+      },
+      {
+        "name": "Color-Change Sapphire",
+        "mohs": 9.0,
+        "distinction": "Sapphire is harder (Mohs 9.0) with different dichroic spectral lines."
+      }
+    ]
+  }
+]
